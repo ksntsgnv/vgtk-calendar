@@ -746,16 +746,5 @@
     "room": "306/310",
     "number": 8,
     "end_number": 8
-  },
-  "47a5139b6e9c9b90601d913dfa06@vgtk-schedule-bot": {
-    "uid": "47a5139b6e9c9b90601d913dfa06@vgtk-schedule-bot",
-    "date": "2026-12-01",
-    "start": "16:20",
-    "end": "17:05",
-    "subject": "Кур. час",
-    "group": "ПСР-11",
-    "room": "310",
-    "number": 9,
-    "end_number": 9
   }
 }
