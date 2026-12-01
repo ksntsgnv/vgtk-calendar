@@ -746,5 +746,60 @@
     "room": "306/310",
     "number": 8,
     "end_number": 8
+  },
+  "7f3d8862f89c63da98ba4f53316b@vgtk-schedule-bot": {
+    "uid": "7f3d8862f89c63da98ba4f53316b@vgtk-schedule-bot",
+    "date": "2026-12-02",
+    "start": "09:00",
+    "end": "10:40",
+    "subject": "Информатика",
+    "group": "ПСМ-113",
+    "room": "306/310",
+    "number": 1,
+    "end_number": 2
+  },
+  "b6aca7395373db0051ab13b4ad8c@vgtk-schedule-bot": {
+    "uid": "b6aca7395373db0051ab13b4ad8c@vgtk-schedule-bot",
+    "date": "2026-12-02",
+    "start": "10:50",
+    "end": "11:35",
+    "subject": "Информатика",
+    "group": "ПСР-11",
+    "room": "306/310",
+    "number": 3,
+    "end_number": 3
+  },
+  "6de076481927326b7b1f7b639636@vgtk-schedule-bot": {
+    "uid": "6de076481927326b7b1f7b639636@vgtk-schedule-bot",
+    "date": "2026-12-02",
+    "start": "11:45",
+    "end": "13:25",
+    "subject": "Информатика",
+    "group": "ПКМ-12",
+    "room": "306/310",
+    "number": 4,
+    "end_number": 5
+  },
+  "2443d7c11aa8c74f6ad65c7a28f2@vgtk-schedule-bot": {
+    "uid": "2443d7c11aa8c74f6ad65c7a28f2@vgtk-schedule-bot",
+    "date": "2026-12-02",
+    "start": "14:30",
+    "end": "15:15",
+    "subject": "Кур. час",
+    "group": "ПСР-11",
+    "room": "34к",
+    "number": 7,
+    "end_number": 7
+  },
+  "a635a1542b47ae96192732ff64a6@vgtk-schedule-bot": {
+    "uid": "a635a1542b47ae96192732ff64a6@vgtk-schedule-bot",
+    "date": "2026-12-02",
+    "start": "15:25",
+    "end": "17:05",
+    "subject": "Инструменты разработки",
+    "group": "ВР-41",
+    "room": "310/306",
+    "number": 8,
+    "end_number": 9
   }
 }
