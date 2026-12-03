@@ -856,5 +856,49 @@
     "room": "306/310",
     "number": 8,
     "end_number": 9
+  },
+  "c05132f0b2c2df38578d671ac51d@vgtk-schedule-bot": {
+    "uid": "c05132f0b2c2df38578d671ac51d@vgtk-schedule-bot",
+    "date": "2026-12-04",
+    "start": "09:00",
+    "end": "10:40",
+    "subject": "Информатика",
+    "group": "ПМЭ-18",
+    "room": "306/310",
+    "number": 1,
+    "end_number": 2
+  },
+  "8f8de4a12af75b02f7ca35efef26@vgtk-schedule-bot": {
+    "uid": "8f8de4a12af75b02f7ca35efef26@vgtk-schedule-bot",
+    "date": "2026-12-04",
+    "start": "12:40",
+    "end": "13:25",
+    "subject": "Компьютерная графика",
+    "group": "ВР-31",
+    "room": "310",
+    "number": 5,
+    "end_number": 5
+  },
+  "9dc7011eb2fb2b0d891185a9a711@vgtk-schedule-bot": {
+    "uid": "9dc7011eb2fb2b0d891185a9a711@vgtk-schedule-bot",
+    "date": "2026-12-04",
+    "start": "14:30",
+    "end": "15:15",
+    "subject": "Компьютерная графика",
+    "group": "ВР-31",
+    "room": "310",
+    "number": 7,
+    "end_number": 7
+  },
+  "cc9ee6cfe2c2b8abe6541cbfcf8f@vgtk-schedule-bot": {
+    "uid": "cc9ee6cfe2c2b8abe6541cbfcf8f@vgtk-schedule-bot",
+    "date": "2026-12-04",
+    "start": "15:25",
+    "end": "17:05",
+    "subject": "Инструменты разработки",
+    "group": "ВР-41",
+    "room": "310",
+    "number": 8,
+    "end_number": 9
   }
 }
