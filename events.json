@@ -868,6 +868,17 @@
     "number": 1,
     "end_number": 2
   },
+  "a9036a8050a89bfaacccb56a0fdd@vgtk-schedule-bot": {
+    "uid": "a9036a8050a89bfaacccb56a0fdd@vgtk-schedule-bot",
+    "date": "2026-12-04",
+    "start": "10:50",
+    "end": "12:30",
+    "subject": "Архитектура ЭВМ",
+    "group": "ВС-41",
+    "room": "306/310",
+    "number": 3,
+    "end_number": 4
+  },
   "8f8de4a12af75b02f7ca35efef26@vgtk-schedule-bot": {
     "uid": "8f8de4a12af75b02f7ca35efef26@vgtk-schedule-bot",
     "date": "2026-12-04",
