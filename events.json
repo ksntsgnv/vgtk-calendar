@@ -911,5 +911,38 @@
     "room": "310",
     "number": 8,
     "end_number": 9
+  },
+  "2e58d5f2a618be2d08e4690b65a7@vgtk-schedule-bot": {
+    "uid": "2e58d5f2a618be2d08e4690b65a7@vgtk-schedule-bot",
+    "date": "2026-12-07",
+    "start": "09:00",
+    "end": "10:40",
+    "subject": "Компьютерная графика",
+    "group": "ВР-31",
+    "room": "310/306",
+    "number": 1,
+    "end_number": 2
+  },
+  "0d1508340179b69468ce7f0f3e70@vgtk-schedule-bot": {
+    "uid": "0d1508340179b69468ce7f0f3e70@vgtk-schedule-bot",
+    "date": "2026-12-07",
+    "start": "10:50",
+    "end": "12:30",
+    "subject": "Информатика",
+    "group": "ПСМ-13",
+    "room": "306/310",
+    "number": 3,
+    "end_number": 4
+  },
+  "78a2419172f8fb610b408eff0c37@vgtk-schedule-bot": {
+    "uid": "78a2419172f8fb610b408eff0c37@vgtk-schedule-bot",
+    "date": "2026-12-07",
+    "start": "12:40",
+    "end": "14:20",
+    "subject": "Инструменты разработки",
+    "group": "ВР-41",
+    "room": "306/306",
+    "number": 5,
+    "end_number": 6
   }
 }
