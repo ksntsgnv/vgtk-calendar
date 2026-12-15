@@ -1087,5 +1087,60 @@
     "room": "310",
     "number": 10,
     "end_number": 11
+  },
+  "f0bc29e8603069cd4db9341a21d3@vgtk-schedule-bot": {
+    "uid": "f0bc29e8603069cd4db9341a21d3@vgtk-schedule-bot",
+    "date": "2026-12-15",
+    "start": "09:00",
+    "end": "09:45",
+    "subject": "Информатика",
+    "group": "ПМЭ-18",
+    "room": "306/310",
+    "number": 1,
+    "end_number": 1
+  },
+  "ab4eb444d751c0db67fb8ca8abd4@vgtk-schedule-bot": {
+    "uid": "ab4eb444d751c0db67fb8ca8abd4@vgtk-schedule-bot",
+    "date": "2026-12-15",
+    "start": "09:55",
+    "end": "10:40",
+    "subject": "Информатика",
+    "group": "ПСМ-113",
+    "room": "306/310",
+    "number": 2,
+    "end_number": 2
+  },
+  "60378dd90976fb4aff3551adb84d@vgtk-schedule-bot": {
+    "uid": "60378dd90976fb4aff3551adb84d@vgtk-schedule-bot",
+    "date": "2026-12-15",
+    "start": "10:50",
+    "end": "12:30",
+    "subject": "Информатика",
+    "group": "ПФО-16",
+    "room": "306/310",
+    "number": 3,
+    "end_number": 4
+  },
+  "2a1f7fc258b2f76f4c60761c5a1b@vgtk-schedule-bot": {
+    "uid": "2a1f7fc258b2f76f4c60761c5a1b@vgtk-schedule-bot",
+    "date": "2026-12-15",
+    "start": "12:40",
+    "end": "14:20",
+    "subject": "Инструменты разработки",
+    "group": "ВР-41",
+    "room": "310/306",
+    "number": 5,
+    "end_number": 6
+  },
+  "0e8188b02571d894c5ede3d43d1f@vgtk-schedule-bot": {
+    "uid": "0e8188b02571d894c5ede3d43d1f@vgtk-schedule-bot",
+    "date": "2026-12-15",
+    "start": "15:25",
+    "end": "17:05",
+    "subject": "Инструменты разработки веб-ресурсов",
+    "group": "ВР-31",
+    "room": "310/306",
+    "number": 8,
+    "end_number": 9
   }
 }
